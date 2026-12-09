@@ -1,6 +1,21 @@
 {
  "spider": "https://ylfeng-tvbox.github.io/tgmusic/spider.jar", 
-  "sites": [
+  "sites": [    {
+      "key": "Bili音乐MV",
+      "name": "🎵音乐MV全集",
+      "type": 3,
+      "api": "csp_BiliGuard",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": {
+        "json": "https://cdn.jsdelivr.net/gh/ylfeng-tvbox/tgmusic@main/bili_music.json"
+      }
+    },
     {
       "key": "Bili全部",
       "name": "🅱哔哩音乐全集",
