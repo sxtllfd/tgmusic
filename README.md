@@ -7,7 +7,7 @@
 在 App 的"配置地址"里填入：
 
 
-https://cdn.jsdelivr.net/gh/sxtllfd/tgmusic@main/config.json
+https://cdn.jsdelivr.net/gh/ylfeng-tvbox/tgmusic@main/config.json
 ## 内容
 
 - 音乐 / MV / 演唱会点播源
